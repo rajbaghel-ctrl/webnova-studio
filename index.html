@@ -1,0 +1,139 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WebNova Studio | Modern Websites. Digital Growth.</title>
+<meta name="description" content="WebNova Studio creates modern, responsive websites for businesses, education and online stores.">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth}
+body{font-family:Arial,sans-serif;background:#080d20;color:#fff;line-height:1.6}
+a{text-decoration:none;color:inherit}
+header{position:sticky;top:0;z-index:10;background:#0b1024ee;border-bottom:1px solid #252c4b;padding:17px 7%;display:flex;justify-content:space-between;align-items:center}
+.logo{font-size:23px;font-weight:800;background:linear-gradient(90deg,#16d9ff,#a855f7);background-clip:text;color:transparent}
+nav{display:flex;gap:22px;font-size:14px;color:#d0d5e8}
+nav a:hover{color:#36d9ff}
+.menu{display:none;background:none;color:white;border:0;font-size:25px}
+.hero{min-height:590px;padding:110px 8%;display:flex;align-items:center;background:radial-gradient(ellipse at 80% 30%,#38216c 0,transparent 38%),radial-gradient(ellipse at 10% 80%,#063b69 0,transparent 35%)}
+.hero-content{max-width:780px}
+.tag{color:#32d9ff;letter-spacing:3px;font-size:12px;font-weight:bold}
+h1{font-size:clamp(43px,8vw,76px);line-height:1.08;margin:22px 0}
+.gradient{background:linear-gradient(90deg,#27dfff,#a855f7);background-clip:text;color:transparent}
+.hero p{color:#b8c2df;font-size:17px;max-width:580px;margin-bottom:30px}
+.btn{display:inline-block;padding:13px 24px;border-radius:9px;background:linear-gradient(100deg,#087cf0,#9333ea);font-weight:bold;margin:5px 8px 5px 0}
+.btn-outline{background:transparent;border:1px solid #6575b5}
+section{padding:85px 8%}
+.section-title{text-align:center;font-size:36px;margin-bottom:12px}
+.subtitle{text-align:center;color:#9da9c8;margin-bottom:45px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
+.card{background:#111a34;border:1px solid #28345a;border-radius:15px;padding:27px;transition:.3s}
+.card:hover{transform:translateY(-6px);border-color:#38c9ff}
+.card h3{margin:12px 0;color:#fff}
+.card p{color:#aebbd6;font-size:14px}
+.symbol{font-size:32px}
+#about{background:#0d142b}
+.about-text{max-width:760px;margin:auto;text-align:center;color:#bac5df;font-size:17px}
+.price{font-size:27px;color:#40d9ff;font-weight:bold;margin:15px 0}
+.price-note{text-align:center;color:#9da9c8;font-size:13px;margin-top:25px}
+.contact{text-align:center;background:radial-gradient(ellipse at center,#26205b,#080d20 70%)}
+footer{text-align:center;padding:27px;color:#8996b5;border-top:1px solid #28345a;font-size:13px}
+@media(max-width:650px){
+ header{padding:15px 5%}
+ nav{display:none;position:absolute;top:60px;left:0;width:100%;background:#10172f;padding:22px;flex-direction:column}
+ nav.open{display:flex}
+ .menu{display:block}
+ .hero{padding:85px 7%;min-height:520px}
+ section{padding:65px 6%}
+ .section-title{font-size:29px}
+}
+</style>
+</head>
+
+<body>
+<header>
+ <div class="logo">✦ WebNova Studio</div>
+ <button class="menu" onclick="document.querySelector('nav').classList.toggle('open')">☰</button>
+ <nav>
+  <a href="#home">Home</a>
+  <a href="#services">Services</a>
+  <a href="#portfolio">Portfolio</a>
+  <a href="#pricing">Pricing</a>
+  <a href="#about">About</a>
+  <a href="#contact">Contact</a>
+ </nav>
+</header>
+
+<main>
+<section class="hero" id="home">
+ <div class="hero-content">
+  <div class="tag">CREATIVE DIGITAL AGENCY</div>
+  <h1>We Build <span class="gradient">Websites</span><br>That Grow Businesses.</h1>
+  <p>We create modern, beautiful and responsive websites that help businesses build their online presence and reach more customers.</p>
+  <a class="btn" href="#contact">Start Your Project →</a>
+  <a class="btn btn-outline" href="#portfolio">Explore Our Work</a>
+ </div>
+</section>
+
+<section id="services">
+ <h2 class="section-title">Our <span class="gradient">Services</span></h2>
+ <p class="subtitle">Digital solutions to help your business move forward.</p>
+ <div class="cards">
+  <div class="card"><div class="symbol">💻</div><h3>Website Development</h3><p>Responsive websites designed for businesses and professionals.</p></div>
+  <div class="card"><div class="symbol">🎨</div><h3>Website Design</h3><p>Clean, attractive and user-friendly website experiences.</p></div>
+  <div class="card"><div class="symbol">🛒</div><h3>E-commerce</h3><p>Online store designs to showcase products and services.</p></div>
+  <div class="card"><div class="symbol">🎓</div><h3>Education Websites</h3><p>Websites for coaching classes, schools and educational institutes.</p></div>
+  <div class="card"><div class="symbol">⚙️</div><h3>Website Maintenance</h3><p>Website updates, improvements and ongoing support.</p></div>
+  <div class="card"><div class="symbol">📱</div><h3>Mobile-Friendly Design</h3><p>Websites that work smoothly on phones, tablets and computers.</p></div>
+ </div>
+</section>
+
+<section id="portfolio">
+ <h2 class="section-title">Our <span class="gradient">Portfolio</span></h2>
+ <p class="subtitle">A preview of the types of websites we aim to create.</p>
+ <div class="cards">
+  <div class="card"><div class="symbol">🏫</div><h3>Education Website</h3><p>A concept design for coaching classes and educational institutes.</p></div>
+  <div class="card"><div class="symbol">🍽️</div><h3>Restaurant Website</h3><p>A concept design for restaurants, cafes and food businesses.</p></div>
+  <div class="card"><div class="symbol">🏢</div><h3>Business Website</h3><p>A concept design for companies and local businesses.</p></div>
+ </div>
+ <p class="price-note">These are demonstration concepts, not completed client projects.</p>
+</section>
+
+<section id="pricing">
+ <h2 class="section-title">Simple <span class="gradient">Packages</span></h2>
+ <p class="subtitle">Starting package ideas. Final quotes depend on project requirements.</p>
+ <div class="cards">
+  <div class="card"><h3>Starter</h3><div class="price">₹2,999+</div><p>Basic informational website<br>Mobile-friendly layout<br>Essential sections</p></div>
+  <div class="card"><h3>Professional</h3><div class="price">₹5,999+</div><p>Custom website design<br>More pages and sections<br>Contact features</p></div>
+  <div class="card"><h3>Advanced</h3><div class="price">Custom Quote</div><p>Advanced features<br>Custom functionality<br>Project-based development</p></div>
+ </div>
+ <p class="price-note">Indicative introductory prices only. Hosting, domains and other paid services may cost extra.</p>
+</section>
+
+<section id="about">
+ <h2 class="section-title">About <span class="gradient">WebNova Studio</span></h2>
+ <p class="about-text">WebNova Studio is a growing web development initiative focused on creating modern digital experiences. Our goal is to help businesses, educational institutes and entrepreneurs establish a professional online presence through thoughtful design and technology.</p>
+</section>
+
+<section class="contact" id="contact">
+ <h2 class="section-title">Let's Build Something <span class="gradient">Great!</span></h2>
+ <p class="subtitle">Have a website idea? We'd love to hear about your project.</p>
+ <a class="btn" href="mailto:">Contact Us</a>
+ <p style="color:#9da9c8;margin-top:18px;font-size:13px">Contact details will be added before launch.</p>
+</section>
+</main>
+
+<footer>
+ <p>© 2026 WebNova Studio. All rights reserved.</p>
+ <p>Modern Websites. Digital Growth.</p>
+</footer>
+<script>
+document.querySelectorAll('nav a').forEach(link=>{
+ link.addEventListener('click',()=>{
+  document.querySelector('nav').classList.remove('open');
+ });
+});
+</script>
+</body>
+</html>
